@@ -1,0 +1,1 @@
+import os; os.makedirs('/output', exist_ok=True); open('/output/entry.txt','w',encoding='utf-8').write("I die during your movie's climax because after buffering your ex's wedding photos all day, even I need one dramatic exit.")
